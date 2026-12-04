@@ -1,0 +1,28 @@
+LIBCONNECT - DEVELOPMENT PROGRESS LOG
+Team: The Binary Duo
+Shoeib Khan (20260166) and Md Abtahi Shahriar Mahim (20251583)
+
+Evidence: screenshots in this folder, and the commit history and issues in our GitHub repository.
+
+October 2026
+- Set up the project: Flask, MySQL and the GitHub repository (Issue #1).
+- Hit MySQL error 1045 (Access denied, using password: NO). Found that database.py sent an empty password and fixed it. Screenshot: 04_Browser_-_MySQL_error_1045_access_denied.png
+- Connected MySQL Workbench to the local database.
+
+November 2026
+- Built the login, borrow and return features and the eBook search in app.py.
+- Uploaded the login and error HTML pages to GitHub.
+- Moved the secret keys into secret_keys.py and added it to .gitignore. Used git check-ignore to confirm it is not uploaded.
+- Fixed a NameError (fetch_one) by importing it from database.py.
+- Moved the eBook search to the Google Books API and handled the HTTP 429 quota message.
+- Improved the GitHub repository: description, topics, social preview and issues.
+
+December 2026
+- Wrote simple automated tests: tests/run_tests.py (6 of 6 passed).
+- Added the login_required decorator explanation, the README and the documentation.
+- Added the database schema file (database/libconnect_schema.sql).
+- Presented the project.
+
+Who did what
+- Shoeib: Flask backend, borrow and return, eBook search, student and loan admin pages, tests, GitHub.
+- Mahim: database schema, HTML and CSS, admin dashboard, books and categories pages.
