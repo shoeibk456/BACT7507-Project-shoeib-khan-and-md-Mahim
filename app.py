@@ -59,15 +59,15 @@ def login_required(required_role):
     def decorator(view_function):
         @wraps(view_function)
         def wrapped_view(*args, **kwargs):
-            # not logged in -> go to the login page
+            # not logged in -- go to the login page
             if "account_id" not in session:
                 flash("Please log in first.", "error")
                 return redirect(url_for("login_page"))
-            # logged in but the wrong role -> send them to their own dashboard
+            # logged in but the wrong role -- send them to their own dashboard
             if session.get("role") != required_role:
                 flash("You do not have permission to open that page.", "error")
                 return redirect(home_for_role(session.get("role")))
-            # everything is fine -> open the page
+            # everything is fine -- open the page
             return view_function(*args, **kwargs)
         return wrapped_view
     return decorator

@@ -24,7 +24,7 @@
             {% with messages = get_flashed_messages(with_categories=true) %}{% for category, message in messages %}<div class="flash flash-{{ category }}">{{ message }}</div>{% endfor %}{% endwith %}
 
             <div class="topbar"><h1>Search eBooks</h1></div>
-            <p class="hint" style="margin-bottom:16px; font-size:14px;">Find books and previews through the Google Books API. Results open on the Google Books website.</p>
+            
 
             <form method="GET" action="{{ url_for('stu_ebook_search') }}" class="search-row">
                 <input type="text" name="q" value="{{ term }}" placeholder="Search by title or author, e.g. Sherlock Holmes">

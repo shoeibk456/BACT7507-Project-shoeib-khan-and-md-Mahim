@@ -4,7 +4,7 @@ import mysql.connector          # the tool that lets Python talk to MySQL
 DB_HOST = "localhost"           
 DB_USER = "root"                
 DB_NAME = "libconnect_db"       
-DB_PASSWORD = "ad0*7tqqyaYK"               
+DB_PASSWORD = "Shoaibkhan786#"               
 
 
 try:
